@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=ed7d3c33525aa708fb3337c09e87e87396a062af6132dfb1c27ef4f40d9f931d -->
+<!-- phil-dev source-sha256=1d17bab0d358bd5fc7e43c2a213632f2e2a6bc96e789919e85b1d77828e59233 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,22 @@ Tous les changements notables de `phil/instant-messenger-bundle` sont consignés
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.3-alpha - 2026-12-16
 
-La prochaine version est la 0.1.1-alpha.
+### Sécurité
+
+- Exige `symfony/form` et `symfony/validator` en 8.2.2 : les versions de sécurité de Symfony du 2026-12-16 corrigent les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `symfony/form` `CVE-2026-151734` et
+  `CVE-2026-149616` ; `symfony/validator` `CVE-2026-151738` (élevé).
+
+## 0.1.2-alpha - 2026-12-08
+
+### Sécurité
+
+- Exige `phil/instant-messenger` 0.1.2-alpha, qui ne copie plus un identifiant refusé dans ses messages ; les versions
+  antérieures ne sont plus acceptées.
+
+## 0.1.1-alpha - 2026-12-01
 
 ### Modifié
 
@@ -21,8 +34,6 @@ La prochaine version est la 0.1.1-alpha.
 
 - Exige `phil/instant-messenger` 0.1.1-alpha, qui n'accepte plus les versions vulnérables de ses propres dépendances ;
   les versions antérieures ne sont plus acceptées.
-- Exige `phil/instant-messenger` 0.1.2-alpha, qui ne copie plus un identifiant refusé dans ses messages ; les versions
-  antérieures ne sont plus acceptées.
 
 ## 0.1.0-alpha - 2026-11-11
 
